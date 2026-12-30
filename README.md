@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SchemaBrain is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://mintlify.app/
+SchemaBrain provides an intelligent documentation platform for agents, enabling self‑updating docs for startups, enterprises, and AI agents. The service offers features like real‑time search, API request tracking, feedback loops, and automated content updates, helping companies such as Microsoft, Amazon, and Coinbase streamline knowledge management. Mintlify’s platform supports customizable pricing, integrations, and a developer portal, positioning it as a leading solution for modern documentation needs.
+
+**Areas:** Company · Documentation · AI · Platform · Knowledge
+
+## SchemaBrain on APIs.io
+
+Everything profiled for SchemaBrain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mintlify-app/](https://apis.io/providers/mintlify-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Mintlify Documentation API](https://apis.io/apis/mintlify-app/mintlify-documentation-api/) — Mintlify provides a documentation API referenced at the Concepts page.
+- [SchemaBrain API](https://apis.io/apis/mintlify-app/mintlify-app-api/) — SchemaBrain API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetProjectUpdateStatusStatusidResponse](https://apis.io/schemas/mintlify-app/mintlify-app-get-project-update-status-statusid-response/)
+- [GetV1ProjectUpdateStatusStatusidResponse](https://apis.io/schemas/mintlify-app/mintlify-app-get-v1-project-update-status-statusid-response/)
+- [PostProjectPreviewProjectidRequest](https://apis.io/schemas/mintlify-app/mintlify-app-post-project-preview-projectid-request/)
+- [PostReadersProjectidInviteRequest](https://apis.io/schemas/mintlify-app/mintlify-app-post-readers-projectid-invite-request/)
+- [PostReadersProjectidInviteResponse](https://apis.io/schemas/mintlify-app/mintlify-app-post-readers-projectid-invite-response/)
+- [PostV1SearchDomainRequest](https://apis.io/schemas/mintlify-app/mintlify-app-post-v1-search-domain-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mintlify App Context](https://apis.io/jsonld/mintlify-app/mintlify-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SchemaBrain API Rules](https://apis.io/rules/mintlify-app/mintlify-app-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SchemaBrain Authentication](https://apis.io/security/mintlify-app/mintlify-app-authentication/)
+- [SchemaBrain Domain Security](https://apis.io/security/mintlify-app/mintlify-app-domain-security/)
+- [SchemaBrain Trust Center](https://apis.io/security/mintlify-app/mintlify-app-trust-center/)
+- [SchemaBrain Vulnerability Disclosure](https://apis.io/security/mintlify-app/mintlify-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SchemaBrain Plans Pricing](https://apis.io/plans/mintlify-app/mintlify-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.mintlify.com/)
+- [Documentation](https://docs.mintlify.com/)
+- [Getting started](https://www.mintlify.com/docs/setup)
+- [API reference](https://www.mintlify.com/docs/reference/concepts)
+- [Pricing](https://www.mintlify.com/pricing.md)
+- [Sign up](https://app.mintlify.com/signup?product=base)
+- [Support](https://www.mintlify.com/support)
+- [Changelog](https://www.mintlify.com/docs/changelog)
+- [Blog](https://www.mintlify.com/blog)
+- [Security](https://www.mintlify.com/security/responsible-disclosure)
+- [Compliance](https://trust.mintlify.com/)
+- [Terms of service](https://www.mintlify.com/legal/terms)
+- [Privacy policy](https://www.mintlify.com/legal/privacy)
+- [GitHub](https://github.com/mintlify)
+- [Status](https://status.mintlify.com/)
+
+## API Evangelist rating
+
+**Kin Score 66.1** — strong · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.6 |
+| Developer ergonomics | 55.8 |
+| Access clarity | 71.9 |
+
+**Agent readiness 44.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 35.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mintlify-app/](https://apis.io/providers/mintlify-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SchemaBrain: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mintlify-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
